@@ -1,10 +1,10 @@
 # PixelQuill for Unreal Engine 5
 
-[Open the English documentation](https://kyuukyuustone.github.io/PixelQuill-Docs/) · [Quick start](https://kyuukyuustone.github.io/PixelQuill-Docs/#start) · [Style examples](https://kyuukyuustone.github.io/PixelQuill-Docs/#presets) · [Blueprint controls](https://kyuukyuustone.github.io/PixelQuill-Docs/#blueprints)
+[Open the English documentation](https://kyuukyuustone.github.io/PixelQuill-Docs/) · [Quick start](https://kyuukyuustone.github.io/PixelQuill-Docs/#start) · [256-line benchmark](https://kyuukyuustone.github.io/PixelQuill-Docs/#performance) · [Style examples](https://kyuukyuustone.github.io/PixelQuill-Docs/#presets) · [Blueprint controls](https://kyuukyuustone.github.io/PixelQuill-Docs/#blueprints)
 
 Draw animated routes, connections and trails from spline points. Use Screen for fixed pixel widths, World for 3D ribbons or Decal to follow visible surfaces. Your game supplies the path and progress.
 
-[![Animated routes in Unreal Engine 5](images/early.png)](https://kyuukyuustone.github.io/PixelQuill-Docs/#examples)
+[![Animated routes in Unreal Engine 5](images/early.webp)](https://kyuukyuustone.github.io/PixelQuill-Docs/#examples)
 
 **PixelQuill 1.1** supports Unreal Engine 5.4–5.9 on Windows x64.
 

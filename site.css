@@ -102,3 +102,6 @@ figcaption{justify-content:center;padding:12px 6px;font-size:13px}
 .stages button{width:75px;padding:10px 5px}
 section+section{margin-top:38px;padding-top:32px}
 }
+
+#presets h3{margin:32px 0 14px}
+#presets .example+img{margin-top:32px}

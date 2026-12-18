@@ -28,7 +28,7 @@ const shot = document.querySelector('#route-frame')
 for (const btn of values) {
   btn.addEventListener('click', () => {
     for (const option of values) option.setAttribute('aria-pressed', String(option === btn))
-    shot.src = 'images/' + btn.dataset.frame + '.png'
+    shot.src = 'images/' + btn.dataset.frame + '.webp'
     shot.alt = shot.dataset.title + ' · ' + btn.textContent
     document.querySelector('#readout').textContent = btn.dataset.value
   })

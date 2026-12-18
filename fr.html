@@ -37,7 +37,7 @@ Français</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a
 <h1>Splines animées pour Unreal Engine 5</h1><p>Avec les Blueprints, guidez les joueurs dans les virages, tracez un vol ou envoyez une impulsion entre deux points.</p>
 <div class="buttons"><a class="primary" href="#start">Démarrage rapide ↓</a><a href="#presets">Exemples de styles ↘</a>
 <a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
-<img class="cover" src="images/early.png" alt="Splines animées pour Unreal Engine 5" width="1280" height="720" fetchpriority="high">
+<img class="cover" src="images/early.webp" alt="Splines animées pour Unreal Engine 5" width="1280" height="720" fetchpriority="high">
 </div></div>
 <div class="wrap layout"><aside><nav><a href="#start"><small>01</small>Démarrage rapide</a>
 <a href="#examples"><small>02</small>Progression du trajet</a>
@@ -57,7 +57,7 @@ Français</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a
 <section id="examples"><h2><small>02</small>Progression du trajet</h2>
 <p>Choisissez une vue pour voir le segment parcouru s’estomper. Le jeu calcule le trajet et la progression, PixelQuill les affiche.</p>
 <figure>
-<img id="route-frame" data-title="Progression du trajet" src="images/mid.png" alt="Progression du trajet · 30%" width="1280" height="720" loading="lazy">
+<img id="route-frame" data-title="Progression du trajet" src="images/mid.webp" alt="Progression du trajet · 30%" width="1280" height="720" loading="lazy">
 <figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
 <button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
 <button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
@@ -67,25 +67,30 @@ Français</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a
 <p>Gardez <strong>Draw Progress</strong> à 1. Avec <strong>Set Traveled Fraction</strong> à 0.30, les premiers 30 % prennent la valeur <strong>Traveled Opacity</strong> (0.25 par défaut). En mode Screen, la longueur projetée varie selon la caméra.</p>
 </section>
 <section id="modes"><h2><small>03</small>Modes de rendu</h2>
-<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<img src="images/modes.webp" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
 <dl class="modes"><div class="screen"><dt>Screen</dt><dd>Largeur fixe en pixels. Les flèches rigides et les ondes au point d’arrivée sont propres à Screen.</dd></div><div class="world"><dt>World</dt><dd>Ruban 3D de largeur définie en cm. Les objets peuvent le masquer.</dd></div><div class="decal"><dt>Decal</dt><dd>Projection sur les surfaces visibles selon la profondeur de la scène. Largeur en cm.</dd></div></dl>
 </section>
 <section id="presets"><h2><small>04</small>Exemples de styles</h2>
 <p>Appliquez le préréglage avant de modifier les valeurs. Ouvrez un exemple pour voir ses réglages.</p>
+<h3 id="performance">256 lignes animées dans une ville</h3>
+<img src="images/performance.webp" alt="256 lignes animées dans une ville" width="1280" height="720" loading="lazy">
+<p>Cette scène a atteint en moyenne 342, 359 et 365 FPS sur trois essais hors écran de 14,4 s chacun après préchauffage. Les performances varient selon le matériel, la scène et les réglages.</p>
+<div class="settings"><span>Screen · Comet</span><span>16 × 16</span><span>Width Pixels 4.8</span><span>Curve Sample Spacing 39</span><span>Sweep Length 11</span></div>
+<p class="note">UE 5.4.4 · Win64 Development · DX12 · 1920 × 1080 · RTX 5070 Ti · Ryzen 7 9700X</p>
 <h3>Connexions urbaines</h3>
-<img src="images/network.png" alt="Connexions urbaines" width="1280" height="720" loading="lazy">
+<img src="images/network.webp" alt="Connexions urbaines" width="1280" height="720" loading="lazy">
 <div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
-<details class="example"><summary>Flèches en virage serré <small>Navigation</small></summary><img src="images/arrows.png" alt="Flèches en virage serré" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
-<details class="example"><summary>Impulsion lumineuse <small>Comet</small></summary><img src="images/comet.png" alt="Impulsion lumineuse" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
-<details class="example"><summary>Centre aminci <small>Prism</small></summary><img src="images/profiles.png" alt="Centre aminci" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
-<details class="example"><summary>Atténuation derrière les objets <small>Screen</small></summary><img src="images/depth.png" alt="Atténuation derrière les objets" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
-<img src="images/cover.png" alt="Exemples de styles" width="1280" height="720" loading="lazy">
-<details class="example"><summary>Les 10 préréglages <small>Style Preset</small></summary><img src="images/styles.png" alt="Les 10 préréglages" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+<details class="example"><summary>Flèches en virage serré <small>Navigation</small></summary><img src="images/arrows.webp" alt="Flèches en virage serré" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>Impulsion lumineuse <small>Comet</small></summary><img src="images/comet.webp" alt="Impulsion lumineuse" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>Centre aminci <small>Prism</small></summary><img src="images/profiles.webp" alt="Centre aminci" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>Atténuation derrière les objets <small>Screen</small></summary><img src="images/depth.webp" alt="Atténuation derrière les objets" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.webp" alt="Exemples de styles" width="1280" height="720" loading="lazy">
+<details class="example"><summary>Les 10 préréglages <small>Style Preset</small></summary><img src="images/styles.webp" alt="Les 10 préréglages" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
 </section>
 <section id="blueprints"><h2><small>05</small>Commandes Blueprint</h2>
 <h3>Tracer une ligne en deux secondes</h3>
 <p>Ajoutez une piste float à la Timeline avec des clés à 0 s (0) et 2 s (1). Reliez <strong>Update</strong> à <strong>Set Draw Progress</strong> sur la ligne et la valeur à <strong>Fraction</strong>. Lancez <strong>Play from Start</strong>. L’embout suit la pointe.</p>
-<img src="images/reveal.png" alt="Tracer une ligne en deux secondes" width="1280" height="720" loading="lazy">
+<img src="images/reveal.webp" alt="Tracer une ligne en deux secondes" width="1280" height="720" loading="lazy">
 <div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>Passez un tableau de points en coordonnées monde et conservez l’acteur renvoyé.</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>Modifiez le trajet ou le rendu du même acteur.</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>Supprimez une ligne ou toutes les lignes du monde actuel.</dd></div></dl>
 </section>

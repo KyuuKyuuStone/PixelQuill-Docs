@@ -37,7 +37,7 @@
 <h1>Unreal Engine 5 스플라인 애니메이션</h1><p>길 안내 화살표, 비행 경로, 노드 사이를 흐르는 빛을 블루프린트로 제어하세요.</p>
 <div class="buttons"><a class="primary" href="#start">빠른 시작 ↓</a><a href="#presets">스타일 예제 ↘</a>
 <a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
-<img class="cover" src="images/early.png" alt="Unreal Engine 5 스플라인 애니메이션" width="1280" height="720" fetchpriority="high">
+<img class="cover" src="images/early.webp" alt="Unreal Engine 5 스플라인 애니메이션" width="1280" height="720" fetchpriority="high">
 </div></div>
 <div class="wrap layout"><aside><nav><a href="#start"><small>01</small>빠른 시작</a>
 <a href="#examples"><small>02</small>경로 진행률</a>
@@ -57,7 +57,7 @@
 <section id="examples"><h2><small>02</small>경로 진행률</h2>
 <p>진행률을 선택해 지나온 구간이 흐려지는 모습을 확인하세요. 게임에서 경로와 진행률을 계산하면 PixelQuill이 그립니다.</p>
 <figure>
-<img id="route-frame" data-title="경로 진행률" src="images/mid.png" alt="경로 진행률 · 30%" width="1280" height="720" loading="lazy">
+<img id="route-frame" data-title="경로 진행률" src="images/mid.webp" alt="경로 진행률 · 30%" width="1280" height="720" loading="lazy">
 <figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
 <button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
 <button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
@@ -67,25 +67,30 @@
 <p><strong>Draw Progress</strong>를 1로 유지하세요. <strong>Set Traveled Fraction</strong>이 0.30이면 앞 30%에 <strong>Traveled Opacity</strong>(기본 0.25)가 적용됩니다. Screen은 화면에 투영된 길이를 사용하므로 시점의 영향을 받습니다.</p>
 </section>
 <section id="modes"><h2><small>03</small>렌더링 모드</h2>
-<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<img src="images/modes.webp" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
 <dl class="modes"><div class="screen"><dt>Screen</dt><dd>픽셀 너비가 일정합니다. 고정 형태 화살표와 끝점 물결은 Screen 전용입니다.</dd></div><div class="world"><dt>World</dt><dd>너비를 cm로 지정하는 리본 메시입니다. 다른 물체에 가려집니다.</dd></div><div class="decal"><dt>Decal</dt><dd>장면 깊이를 이용해 보이는 표면에 투영합니다. 너비 단위는 cm입니다.</dd></div></dl>
 </section>
 <section id="presets"><h2><small>04</small>스타일 예제</h2>
 <p>프리셋 적용 후 값을 조절하세요. 예제를 열어 설정을 확인하세요.</p>
+<h3 id="performance">도시에서 동시에 움직이는 선 256개</h3>
+<img src="images/performance.webp" alt="도시에서 동시에 움직이는 선 256개" width="1280" height="720" loading="lazy">
+<p>이 장면의 오프스크린 테스트 3회 평균은 각각 342, 359, 365 FPS였습니다. 매회 예열 후 14.4초 동안 측정했습니다. 성능은 하드웨어, 장면 복잡도 및 선 설정에 따라 달라집니다.</p>
+<div class="settings"><span>Screen · Comet</span><span>16 × 16</span><span>Width Pixels 4.8</span><span>Curve Sample Spacing 39</span><span>Sweep Length 11</span></div>
+<p class="note">UE 5.4.4 · Win64 Development · DX12 · 1920 × 1080 · RTX 5070 Ti · Ryzen 7 9700X</p>
 <h3>도시 연결선</h3>
-<img src="images/network.png" alt="도시 연결선" width="1280" height="720" loading="lazy">
+<img src="images/network.webp" alt="도시 연결선" width="1280" height="720" loading="lazy">
 <div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
-<details class="example"><summary>급커브 화살표 <small>Navigation</small></summary><img src="images/arrows.png" alt="급커브 화살표" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
-<details class="example"><summary>이동하는 펄스 <small>Comet</small></summary><img src="images/comet.png" alt="이동하는 펄스" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
-<details class="example"><summary>가운데 좁히기 <small>Prism</small></summary><img src="images/profiles.png" alt="가운데 좁히기" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
-<details class="example"><summary>가려진 부분 흐리게 <small>Screen</small></summary><img src="images/depth.png" alt="가려진 부분 흐리게" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
-<img src="images/cover.png" alt="스타일 예제" width="1280" height="720" loading="lazy">
-<details class="example"><summary>프리셋 10종 <small>Style Preset</small></summary><img src="images/styles.png" alt="프리셋 10종" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+<details class="example"><summary>급커브 화살표 <small>Navigation</small></summary><img src="images/arrows.webp" alt="급커브 화살표" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>이동하는 펄스 <small>Comet</small></summary><img src="images/comet.webp" alt="이동하는 펄스" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>가운데 좁히기 <small>Prism</small></summary><img src="images/profiles.webp" alt="가운데 좁히기" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>가려진 부분 흐리게 <small>Screen</small></summary><img src="images/depth.webp" alt="가려진 부분 흐리게" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.webp" alt="스타일 예제" width="1280" height="720" loading="lazy">
+<details class="example"><summary>프리셋 10종 <small>Style Preset</small></summary><img src="images/styles.webp" alt="프리셋 10종" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
 </section>
 <section id="blueprints"><h2><small>05</small>블루프린트 제어</h2>
 <h3>2초 동안 선 그리기</h3>
 <p>타임라인의 플로트 트랙에 0초에서 0, 2초에서 1인 키를 만드세요. <strong>Update</strong>를 선의 <strong>Set Draw Progress</strong>에, 트랙 출력을 <strong>Fraction</strong>에 연결하세요. <strong>Play from Start</strong>를 실행하면 끝 장식도 함께 이동합니다.</p>
-<img src="images/reveal.png" alt="2초 동안 선 그리기" width="1280" height="720" loading="lazy">
+<img src="images/reveal.webp" alt="2초 동안 선 그리기" width="1280" height="720" loading="lazy">
 <div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>월드 좌표 배열을 전달하고 반환된 액터를 저장하세요.</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>같은 액터의 경로나 렌더링 방식을 변경합니다.</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>선 하나 또는 현재 월드의 모든 선을 제거합니다.</dd></div></dl>
 </section>

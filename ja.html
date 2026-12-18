@@ -37,7 +37,7 @@
 <h1>Unreal Engine 5 のスプラインをアニメーション化</h1><p>曲がり角での道案内、飛行経路の描画、ノード間を走る光のパルスをブループリントで制御できます。</p>
 <div class="buttons"><a class="primary" href="#start">クイックスタート ↓</a><a href="#presets">スタイル例 ↘</a>
 <a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
-<img class="cover" src="images/early.png" alt="Unreal Engine 5 のスプラインをアニメーション化" width="1280" height="720" fetchpriority="high">
+<img class="cover" src="images/early.webp" alt="Unreal Engine 5 のスプラインをアニメーション化" width="1280" height="720" fetchpriority="high">
 </div></div>
 <div class="wrap layout"><aside><nav><a href="#start"><small>01</small>クイックスタート</a>
 <a href="#examples"><small>02</small>ルートの進捗</a>
@@ -57,7 +57,7 @@
 <section id="examples"><h2><small>02</small>ルートの進捗</h2>
 <p>進捗を選ぶと通過区間が薄くなります。ゲーム側で経路と進捗を計算し、PixelQuill で描画します。</p>
 <figure>
-<img id="route-frame" data-title="ルートの進捗" src="images/mid.png" alt="ルートの進捗 · 30%" width="1280" height="720" loading="lazy">
+<img id="route-frame" data-title="ルートの進捗" src="images/mid.webp" alt="ルートの進捗 · 30%" width="1280" height="720" loading="lazy">
 <figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
 <button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
 <button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
@@ -67,25 +67,30 @@
 <p><strong>Draw Progress</strong> は 1 に固定します。<strong>Set Traveled Fraction</strong> を 0.30 にすると先頭 30% の不透明度が <strong>Traveled Opacity</strong>（初期値 0.25）になります。Screen は投影長を使うため視点の影響を受けます。</p>
 </section>
 <section id="modes"><h2><small>03</small>描画モード</h2>
-<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<img src="images/modes.webp" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
 <dl class="modes"><div class="screen"><dt>Screen</dt><dd>幅はピクセル単位で一定。変形しない矢印と終点の波紋は Screen 専用です。</dd></div><div class="world"><dt>World</dt><dd>幅を cm で指定する帯状メッシュ。物体の裏に隠れます。</dd></div><div class="decal"><dt>Decal</dt><dd>シーン深度を使って可視面に投影します。幅は cm 単位です。</dd></div></dl>
 </section>
 <section id="presets"><h2><small>04</small>スタイル例</h2>
 <p>プリセットを適用してから値を調整します。各例を開くと設定が表示されます。</p>
+<h3 id="performance">都市に 256 本のラインを同時描画</h3>
+<img src="images/performance.webp" alt="都市に 256 本のラインを同時描画" width="1280" height="720" loading="lazy">
+<p>オフスクリーン計測 3 回の平均はそれぞれ 342、359、365 FPS でした。各回ともウォームアップ後に 14.4 秒間計測しました。性能は機材、シーンの複雑さ、ライン設定で変わります。</p>
+<div class="settings"><span>Screen · Comet</span><span>16 × 16</span><span>Width Pixels 4.8</span><span>Curve Sample Spacing 39</span><span>Sweep Length 11</span></div>
+<p class="note">UE 5.4.4 · Win64 Development · DX12 · 1920 × 1080 · RTX 5070 Ti · Ryzen 7 9700X</p>
 <h3>街を結ぶ光の軌跡</h3>
-<img src="images/network.png" alt="街を結ぶ光の軌跡" width="1280" height="720" loading="lazy">
+<img src="images/network.webp" alt="街を結ぶ光の軌跡" width="1280" height="720" loading="lazy">
 <div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
-<details class="example"><summary>急カーブの矢印 <small>Navigation</small></summary><img src="images/arrows.png" alt="急カーブの矢印" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
-<details class="example"><summary>移動する光 <small>Comet</small></summary><img src="images/comet.png" alt="移動する光" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
-<details class="example"><summary>中央を細くする <small>Prism</small></summary><img src="images/profiles.png" alt="中央を細くする" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
-<details class="example"><summary>遮蔽部分のフェード <small>Screen</small></summary><img src="images/depth.png" alt="遮蔽部分のフェード" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
-<img src="images/cover.png" alt="スタイル例" width="1280" height="720" loading="lazy">
-<details class="example"><summary>全 10 プリセット <small>Style Preset</small></summary><img src="images/styles.png" alt="全 10 プリセット" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+<details class="example"><summary>急カーブの矢印 <small>Navigation</small></summary><img src="images/arrows.webp" alt="急カーブの矢印" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>移動する光 <small>Comet</small></summary><img src="images/comet.webp" alt="移動する光" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>中央を細くする <small>Prism</small></summary><img src="images/profiles.webp" alt="中央を細くする" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>遮蔽部分のフェード <small>Screen</small></summary><img src="images/depth.webp" alt="遮蔽部分のフェード" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.webp" alt="スタイル例" width="1280" height="720" loading="lazy">
+<details class="example"><summary>全 10 プリセット <small>Style Preset</small></summary><img src="images/styles.webp" alt="全 10 プリセット" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
 </section>
 <section id="blueprints"><h2><small>05</small>ブループリント操作</h2>
 <h3>2 秒かけて線を描く</h3>
 <p>タイムラインに浮動小数点トラックを追加し、0 秒に 0、2 秒に 1 を設定します。<strong>Update</strong> をラインの <strong>Set Draw Progress</strong> に、値を <strong>Fraction</strong> に接続します。<strong>Play from Start</strong> で再生すると終端が先端に追従します。</p>
-<img src="images/reveal.png" alt="2 秒かけて線を描く" width="1280" height="720" loading="lazy">
+<img src="images/reveal.webp" alt="2 秒かけて線を描く" width="1280" height="720" loading="lazy">
 <div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>ワールド座標の配列を渡し、戻り値のアクターを保持します。</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>同じアクターの経路や描画方法を変更します。</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>線を 1 本、または現在のワールド内の全ラインを削除します。</dd></div></dl>
 </section>

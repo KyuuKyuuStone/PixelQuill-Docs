@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelQuill 1.1 · 虚幻引擎 5 的动态样条线 | 使用文档</title>
+<meta name="description" content="用蓝图绘制转弯引导箭头、逐段展开的飞行轨迹，或在节点之间传递的光脉冲。">
+<link rel="canonical" href="https://kyuukyuustone.github.io/PixelQuill-Docs/zh.html">
+<link rel="alternate" hreflang="en" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kyuukyuustone.github.io/PixelQuill-Docs/zh.html">
+<link rel="alternate" hreflang="ja" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ja.html">
+<link rel="alternate" hreflang="ko" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ko.html">
+<link rel="alternate" hreflang="es" href="https://kyuukyuustone.github.io/PixelQuill-Docs/es.html">
+<link rel="alternate" hreflang="fr" href="https://kyuukyuustone.github.io/PixelQuill-Docs/fr.html">
+<link rel="alternate" hreflang="de" href="https://kyuukyuustone.github.io/PixelQuill-Docs/de.html">
+<link rel="alternate" hreflang="pt-BR" href="https://kyuukyuustone.github.io/PixelQuill-Docs/pt-br.html">
+<link rel="alternate" hreflang="x-default" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<meta property="og:image" content="https://kyuukyuustone.github.io/PixelQuill-Docs/images/early.png">
+<meta property="og:title" content="PixelQuill 1.1 · 虚幻引擎 5 的动态样条线 | 使用文档">
+<meta property="og:description" content="用蓝图绘制转弯引导箭头、逐段展开的飞行轨迹，或在节点之间传递的光脉冲。">
+<meta property="og:url" content="https://kyuukyuustone.github.io/PixelQuill-Docs/zh.html">
+<meta name="theme-color" content="#0a101c">
+<link rel="icon" href="images/feather.png">
+<link rel="stylesheet" href="site.css">
+<script src="links.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img width="36" height="36" src="images/feather.png" alt="">PixelQuill</a><span class="subtitle">使用文档</span>
+<details class="language"><summary>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+简体中文</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a><a href="zh.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="ja.html" lang="ja" hreflang="ja" >日本語</a><a href="ko.html" lang="ko" hreflang="ko" >한국어</a><a href="es.html" lang="es" hreflang="es" >Español</a><a href="fr.html" lang="fr" hreflang="fr" >Français</a><a href="de.html" lang="de" hreflang="de" >Deutsch</a><a href="pt-br.html" lang="pt-BR" hreflang="pt-BR" >Português do Brasil</a></nav></details></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><div class="eyebrow">PixelQuill 1.1 <b>·</b> UE 5.4–5.9 <b>·</b> Win64</div>
+<h1>虚幻引擎 5 的动态样条线</h1><p>用蓝图绘制转弯引导箭头、逐段展开的飞行轨迹，或在节点之间传递的光脉冲。</p>
+<div class="buttons"><a class="primary" href="#start">快速上手 ↓</a><a href="#presets">样式案例 ↘</a>
+<a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
+<img class="cover" src="images/early.png" alt="虚幻引擎 5 的动态样条线" width="1280" height="720" fetchpriority="high">
+</div></div>
+<div class="wrap layout"><aside><nav><a href="#start"><small>01</small>快速上手</a>
+<a href="#examples"><small>02</small>路线进度</a>
+<a href="#modes"><small>03</small>渲染模式</a>
+<a href="#presets"><small>04</small>样式案例</a>
+<a href="#blueprints"><small>05</small>蓝图控制</a>
+<a href="#packaging"><small>06</small>打包</a></nav></aside>
+<article>
+<section id="start"><h2><small>01</small>快速上手</h2>
+<p>PixelQuill 是付费插件，仅通过 Fab 购买和下载。</p>
+<ol>
+<li>安装后，在 <strong>Edit → Plugins</strong> 中启用以下两个插件，重启编辑器。<div class="settings"><span>PixelQuill</span><span>ProceduralMeshComponent</span></div></li>
+<li>在内容浏览器设置中勾选 <strong>Show Plugin Content</strong>。将下方蓝图拖入关卡，移动样条控制点。<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
+<li>按下方设置参数，点击 <strong>Apply Selected Style</strong>，再开启视口的 <strong>Realtime</strong>。<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
+<li>用 <strong>Flow Speed</strong> 调整箭头速度，用 <strong>Tiling Period</strong> 调整间距。</li></ol>
+</section>
+<section id="examples"><h2><small>02</small>路线进度</h2>
+<p>切换进度，观察已走过的路段变暗。游戏负责寻路和计算进度，PixelQuill 负责绘制。</p>
+<figure>
+<img id="route-frame" data-title="路线进度" src="images/mid.png" alt="路线进度 · 30%" width="1280" height="720" loading="lazy">
+<figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
+<button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
+<button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
+<button data-frame="late" data-value="0.58" aria-pressed="false">58%</button></div></figcaption>
+</figure>
+<div class="settings"><span>Screen · Navigation</span><span>Width Pixels 31</span><span>Flow Speed 3.5</span><span>Corner Radius 2.25</span></div>
+<p>让 <strong>Draw Progress</strong> 保持为 1。将 <strong>Set Traveled Fraction</strong> 设为 0.30，前 30% 的不透明度将降至 <strong>Traveled Opacity</strong>（默认 0.25）。Screen 按投影长度计算，结果会随视角变化。</p>
+</section>
+<section id="modes"><h2><small>03</small>渲染模式</h2>
+<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<dl class="modes"><div class="screen"><dt>Screen</dt><dd>固定像素宽度。刚性箭头和终点涟漪仅支持 Screen。</dd></div><div class="world"><dt>World</dt><dd>以厘米为宽度单位的带状网格，可被场景物体遮挡。</dd></div><div class="decal"><dt>Decal</dt><dd>根据场景深度投射到可见表面，宽度单位为厘米。</dd></div></dl>
+</section>
+<section id="presets"><h2><small>04</small>样式案例</h2>
+<p>先应用预设，再修改参数。展开案例查看设置。</p>
+<h3>跨楼宇光弧</h3>
+<img src="images/network.png" alt="跨楼宇光弧" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
+<details class="example"><summary>急转弯箭头 <small>Navigation</small></summary><img src="images/arrows.png" alt="急转弯箭头" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>流动光脉冲 <small>Comet</small></summary><img src="images/comet.png" alt="流动光脉冲" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>中段收窄 <small>Prism</small></summary><img src="images/profiles.png" alt="中段收窄" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>遮挡淡化 <small>Screen</small></summary><img src="images/depth.png" alt="遮挡淡化" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.png" alt="样式案例" width="1280" height="720" loading="lazy">
+<details class="example"><summary>全部 10 种预设 <small>Style Preset</small></summary><img src="images/styles.png" alt="全部 10 种预设" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+</section>
+<section id="blueprints"><h2><small>05</small>蓝图控制</h2>
+<h3>用两秒展开线条</h3>
+<p>给时间轴添加浮点轨道，在 0 秒设值 0，2 秒设值 1。将 <strong>Update</strong> 连到线条的 <strong>Set Draw Progress</strong>，浮点输出连到 <strong>Fraction</strong>。触发 <strong>Play from Start</strong>，端点图案就会随线尖前进。</p>
+<img src="images/reveal.png" alt="用两秒展开线条" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
+<dl><div class="spawn"><dt>Spawn Line</dt><dd>传入世界坐标点数组，保存返回的线条对象。</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>在同一个对象上更新路线或切换渲染方式。</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>移除单条线，或清除当前世界中的全部线条。</dd></div></dl>
+</section>
+<section id="packaging"><h2><small>06</small>打包</h2>
+<p>若所有线条都在运行时生成，请在打包前将 <strong>/PixelQuill</strong> 加入以下列表，确保材质和图标被打包。</p>
+<div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
+<p class="note">截图仅演示设置效果，演示场景不随插件提供。</p>
+</section>
+</article></div>
+</main>
+<footer><div class="wrap bar"><a href="#top">PixelQuill ↑</a><a href="https://github.com/KyuuKyuuStone/PixelQuill-Docs">GitHub ↗</a></div></footer>
+</body></html>

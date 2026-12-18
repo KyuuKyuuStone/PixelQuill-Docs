@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelQuill 1.1 · Unreal Engine 5 스플라인 애니메이션 | 문서</title>
+<meta name="description" content="길 안내 화살표, 비행 경로, 노드 사이를 흐르는 빛을 블루프린트로 제어하세요.">
+<link rel="canonical" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ko.html">
+<link rel="alternate" hreflang="en" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kyuukyuustone.github.io/PixelQuill-Docs/zh.html">
+<link rel="alternate" hreflang="ja" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ja.html">
+<link rel="alternate" hreflang="ko" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ko.html">
+<link rel="alternate" hreflang="es" href="https://kyuukyuustone.github.io/PixelQuill-Docs/es.html">
+<link rel="alternate" hreflang="fr" href="https://kyuukyuustone.github.io/PixelQuill-Docs/fr.html">
+<link rel="alternate" hreflang="de" href="https://kyuukyuustone.github.io/PixelQuill-Docs/de.html">
+<link rel="alternate" hreflang="pt-BR" href="https://kyuukyuustone.github.io/PixelQuill-Docs/pt-br.html">
+<link rel="alternate" hreflang="x-default" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<meta property="og:image" content="https://kyuukyuustone.github.io/PixelQuill-Docs/images/early.png">
+<meta property="og:title" content="PixelQuill 1.1 · Unreal Engine 5 스플라인 애니메이션 | 문서">
+<meta property="og:description" content="길 안내 화살표, 비행 경로, 노드 사이를 흐르는 빛을 블루프린트로 제어하세요.">
+<meta property="og:url" content="https://kyuukyuustone.github.io/PixelQuill-Docs/ko.html">
+<meta name="theme-color" content="#0a101c">
+<link rel="icon" href="images/feather.png">
+<link rel="stylesheet" href="site.css">
+<script src="links.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img width="36" height="36" src="images/feather.png" alt="">PixelQuill</a><span class="subtitle">문서</span>
+<details class="language"><summary>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+한국어</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a><a href="zh.html" lang="zh-Hans" hreflang="zh-Hans" >简体中文</a><a href="ja.html" lang="ja" hreflang="ja" >日本語</a><a href="ko.html" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="es.html" lang="es" hreflang="es" >Español</a><a href="fr.html" lang="fr" hreflang="fr" >Français</a><a href="de.html" lang="de" hreflang="de" >Deutsch</a><a href="pt-br.html" lang="pt-BR" hreflang="pt-BR" >Português do Brasil</a></nav></details></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><div class="eyebrow">PixelQuill 1.1 <b>·</b> UE 5.4–5.9 <b>·</b> Win64</div>
+<h1>Unreal Engine 5 스플라인 애니메이션</h1><p>길 안내 화살표, 비행 경로, 노드 사이를 흐르는 빛을 블루프린트로 제어하세요.</p>
+<div class="buttons"><a class="primary" href="#start">빠른 시작 ↓</a><a href="#presets">스타일 예제 ↘</a>
+<a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
+<img class="cover" src="images/early.png" alt="Unreal Engine 5 스플라인 애니메이션" width="1280" height="720" fetchpriority="high">
+</div></div>
+<div class="wrap layout"><aside><nav><a href="#start"><small>01</small>빠른 시작</a>
+<a href="#examples"><small>02</small>경로 진행률</a>
+<a href="#modes"><small>03</small>렌더링 모드</a>
+<a href="#presets"><small>04</small>스타일 예제</a>
+<a href="#blueprints"><small>05</small>블루프린트 제어</a>
+<a href="#packaging"><small>06</small>패키징</a></nav></aside>
+<article>
+<section id="start"><h2><small>01</small>빠른 시작</h2>
+<p>PixelQuill은 Fab에서만 구매하고 다운로드할 수 있는 유료 플러그인입니다.</p>
+<ol>
+<li>설치 후 <strong>Edit → Plugins</strong>에서 아래 두 플러그인을 켜고 에디터를 다시 시작하세요.<div class="settings"><span>PixelQuill</span><span>ProceduralMeshComponent</span></div></li>
+<li>콘텐츠 브라우저 설정에서 <strong>Show Plugin Content</strong>를 켜세요. 아래 액터를 레벨에 끌어 놓고 스플라인 포인트를 옮기세요.<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
+<li>아래 값을 설정하고 <strong>Apply Selected Style</strong>을 누른 후 뷰포트에서 <strong>Realtime</strong>을 켜세요.<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
+<li><strong>Flow Speed</strong>로 화살표 속도를, <strong>Tiling Period</strong>로 간격을 조절하세요.</li></ol>
+</section>
+<section id="examples"><h2><small>02</small>경로 진행률</h2>
+<p>진행률을 선택해 지나온 구간이 흐려지는 모습을 확인하세요. 게임에서 경로와 진행률을 계산하면 PixelQuill이 그립니다.</p>
+<figure>
+<img id="route-frame" data-title="경로 진행률" src="images/mid.png" alt="경로 진행률 · 30%" width="1280" height="720" loading="lazy">
+<figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
+<button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
+<button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
+<button data-frame="late" data-value="0.58" aria-pressed="false">58%</button></div></figcaption>
+</figure>
+<div class="settings"><span>Screen · Navigation</span><span>Width Pixels 31</span><span>Flow Speed 3.5</span><span>Corner Radius 2.25</span></div>
+<p><strong>Draw Progress</strong>를 1로 유지하세요. <strong>Set Traveled Fraction</strong>이 0.30이면 앞 30%에 <strong>Traveled Opacity</strong>(기본 0.25)가 적용됩니다. Screen은 화면에 투영된 길이를 사용하므로 시점의 영향을 받습니다.</p>
+</section>
+<section id="modes"><h2><small>03</small>렌더링 모드</h2>
+<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<dl class="modes"><div class="screen"><dt>Screen</dt><dd>픽셀 너비가 일정합니다. 고정 형태 화살표와 끝점 물결은 Screen 전용입니다.</dd></div><div class="world"><dt>World</dt><dd>너비를 cm로 지정하는 리본 메시입니다. 다른 물체에 가려집니다.</dd></div><div class="decal"><dt>Decal</dt><dd>장면 깊이를 이용해 보이는 표면에 투영합니다. 너비 단위는 cm입니다.</dd></div></dl>
+</section>
+<section id="presets"><h2><small>04</small>스타일 예제</h2>
+<p>프리셋 적용 후 값을 조절하세요. 예제를 열어 설정을 확인하세요.</p>
+<h3>도시 연결선</h3>
+<img src="images/network.png" alt="도시 연결선" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
+<details class="example"><summary>급커브 화살표 <small>Navigation</small></summary><img src="images/arrows.png" alt="급커브 화살표" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>이동하는 펄스 <small>Comet</small></summary><img src="images/comet.png" alt="이동하는 펄스" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>가운데 좁히기 <small>Prism</small></summary><img src="images/profiles.png" alt="가운데 좁히기" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>가려진 부분 흐리게 <small>Screen</small></summary><img src="images/depth.png" alt="가려진 부분 흐리게" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.png" alt="스타일 예제" width="1280" height="720" loading="lazy">
+<details class="example"><summary>프리셋 10종 <small>Style Preset</small></summary><img src="images/styles.png" alt="프리셋 10종" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+</section>
+<section id="blueprints"><h2><small>05</small>블루프린트 제어</h2>
+<h3>2초 동안 선 그리기</h3>
+<p>타임라인의 플로트 트랙에 0초에서 0, 2초에서 1인 키를 만드세요. <strong>Update</strong>를 선의 <strong>Set Draw Progress</strong>에, 트랙 출력을 <strong>Fraction</strong>에 연결하세요. <strong>Play from Start</strong>를 실행하면 끝 장식도 함께 이동합니다.</p>
+<img src="images/reveal.png" alt="2초 동안 선 그리기" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
+<dl><div class="spawn"><dt>Spawn Line</dt><dd>월드 좌표 배열을 전달하고 반환된 액터를 저장하세요.</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>같은 액터의 경로나 렌더링 방식을 변경합니다.</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>선 하나 또는 현재 월드의 모든 선을 제거합니다.</dd></div></dl>
+</section>
+<section id="packaging"><h2><small>06</small>패키징</h2>
+<p>모든 선을 런타임에 생성한다면 패키징 전에 다음 목록에 <strong>/PixelQuill</strong>을 추가해 머티리얼과 아이콘을 포함하세요.</p>
+<div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
+<p class="note">스크린샷은 설정 예시입니다. 데모 장면은 포함되지 않습니다.</p>
+</section>
+</article></div>
+</main>
+<footer><div class="wrap bar"><a href="#top">PixelQuill ↑</a><a href="https://github.com/KyuuKyuuStone/PixelQuill-Docs">GitHub ↗</a></div></footer>
+</body></html>

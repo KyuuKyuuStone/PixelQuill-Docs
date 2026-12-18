@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelQuill 1.1 · Unreal Engine 5 のスプラインをアニメーション化 | ドキュメント</title>
+<meta name="description" content="曲がり角での道案内、飛行経路の描画、ノード間を走る光のパルスをブループリントで制御できます。">
+<link rel="canonical" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ja.html">
+<link rel="alternate" hreflang="en" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kyuukyuustone.github.io/PixelQuill-Docs/zh.html">
+<link rel="alternate" hreflang="ja" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ja.html">
+<link rel="alternate" hreflang="ko" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ko.html">
+<link rel="alternate" hreflang="es" href="https://kyuukyuustone.github.io/PixelQuill-Docs/es.html">
+<link rel="alternate" hreflang="fr" href="https://kyuukyuustone.github.io/PixelQuill-Docs/fr.html">
+<link rel="alternate" hreflang="de" href="https://kyuukyuustone.github.io/PixelQuill-Docs/de.html">
+<link rel="alternate" hreflang="pt-BR" href="https://kyuukyuustone.github.io/PixelQuill-Docs/pt-br.html">
+<link rel="alternate" hreflang="x-default" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<meta property="og:image" content="https://kyuukyuustone.github.io/PixelQuill-Docs/images/early.png">
+<meta property="og:title" content="PixelQuill 1.1 · Unreal Engine 5 のスプラインをアニメーション化 | ドキュメント">
+<meta property="og:description" content="曲がり角での道案内、飛行経路の描画、ノード間を走る光のパルスをブループリントで制御できます。">
+<meta property="og:url" content="https://kyuukyuustone.github.io/PixelQuill-Docs/ja.html">
+<meta name="theme-color" content="#0a101c">
+<link rel="icon" href="images/feather.png">
+<link rel="stylesheet" href="site.css">
+<script src="links.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img width="36" height="36" src="images/feather.png" alt="">PixelQuill</a><span class="subtitle">ドキュメント</span>
+<details class="language"><summary>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+日本語</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a><a href="zh.html" lang="zh-Hans" hreflang="zh-Hans" >简体中文</a><a href="ja.html" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="ko.html" lang="ko" hreflang="ko" >한국어</a><a href="es.html" lang="es" hreflang="es" >Español</a><a href="fr.html" lang="fr" hreflang="fr" >Français</a><a href="de.html" lang="de" hreflang="de" >Deutsch</a><a href="pt-br.html" lang="pt-BR" hreflang="pt-BR" >Português do Brasil</a></nav></details></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><div class="eyebrow">PixelQuill 1.1 <b>·</b> UE 5.4–5.9 <b>·</b> Win64</div>
+<h1>Unreal Engine 5 のスプラインをアニメーション化</h1><p>曲がり角での道案内、飛行経路の描画、ノード間を走る光のパルスをブループリントで制御できます。</p>
+<div class="buttons"><a class="primary" href="#start">クイックスタート ↓</a><a href="#presets">スタイル例 ↘</a>
+<a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
+<img class="cover" src="images/early.png" alt="Unreal Engine 5 のスプラインをアニメーション化" width="1280" height="720" fetchpriority="high">
+</div></div>
+<div class="wrap layout"><aside><nav><a href="#start"><small>01</small>クイックスタート</a>
+<a href="#examples"><small>02</small>ルートの進捗</a>
+<a href="#modes"><small>03</small>描画モード</a>
+<a href="#presets"><small>04</small>スタイル例</a>
+<a href="#blueprints"><small>05</small>ブループリント操作</a>
+<a href="#packaging"><small>06</small>パッケージ化</a></nav></aside>
+<article>
+<section id="start"><h2><small>01</small>クイックスタート</h2>
+<p>PixelQuill は有料プラグインです。購入とダウンロードは Fab 限定です。</p>
+<ol>
+<li>インストール後、<strong>Edit → Plugins</strong> で次の 2 つを有効にし、エディタを再起動します。<div class="settings"><span>PixelQuill</span><span>ProceduralMeshComponent</span></div></li>
+<li>コンテンツブラウザの設定で <strong>Show Plugin Content</strong> を有効にします。下のアクターをレベルにドラッグしてスプラインの点を移動します。<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
+<li>次の値を設定して <strong>Apply Selected Style</strong> を押し、ビューポートの <strong>Realtime</strong> を有効にします。<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
+<li><strong>Flow Speed</strong> で矢印の速度を、<strong>Tiling Period</strong> で間隔を調整します。</li></ol>
+</section>
+<section id="examples"><h2><small>02</small>ルートの進捗</h2>
+<p>進捗を選ぶと通過区間が薄くなります。ゲーム側で経路と進捗を計算し、PixelQuill で描画します。</p>
+<figure>
+<img id="route-frame" data-title="ルートの進捗" src="images/mid.png" alt="ルートの進捗 · 30%" width="1280" height="720" loading="lazy">
+<figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
+<button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
+<button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
+<button data-frame="late" data-value="0.58" aria-pressed="false">58%</button></div></figcaption>
+</figure>
+<div class="settings"><span>Screen · Navigation</span><span>Width Pixels 31</span><span>Flow Speed 3.5</span><span>Corner Radius 2.25</span></div>
+<p><strong>Draw Progress</strong> は 1 に固定します。<strong>Set Traveled Fraction</strong> を 0.30 にすると先頭 30% の不透明度が <strong>Traveled Opacity</strong>（初期値 0.25）になります。Screen は投影長を使うため視点の影響を受けます。</p>
+</section>
+<section id="modes"><h2><small>03</small>描画モード</h2>
+<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<dl class="modes"><div class="screen"><dt>Screen</dt><dd>幅はピクセル単位で一定。変形しない矢印と終点の波紋は Screen 専用です。</dd></div><div class="world"><dt>World</dt><dd>幅を cm で指定する帯状メッシュ。物体の裏に隠れます。</dd></div><div class="decal"><dt>Decal</dt><dd>シーン深度を使って可視面に投影します。幅は cm 単位です。</dd></div></dl>
+</section>
+<section id="presets"><h2><small>04</small>スタイル例</h2>
+<p>プリセットを適用してから値を調整します。各例を開くと設定が表示されます。</p>
+<h3>街を結ぶ光の軌跡</h3>
+<img src="images/network.png" alt="街を結ぶ光の軌跡" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
+<details class="example"><summary>急カーブの矢印 <small>Navigation</small></summary><img src="images/arrows.png" alt="急カーブの矢印" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>移動する光 <small>Comet</small></summary><img src="images/comet.png" alt="移動する光" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>中央を細くする <small>Prism</small></summary><img src="images/profiles.png" alt="中央を細くする" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>遮蔽部分のフェード <small>Screen</small></summary><img src="images/depth.png" alt="遮蔽部分のフェード" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.png" alt="スタイル例" width="1280" height="720" loading="lazy">
+<details class="example"><summary>全 10 プリセット <small>Style Preset</small></summary><img src="images/styles.png" alt="全 10 プリセット" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+</section>
+<section id="blueprints"><h2><small>05</small>ブループリント操作</h2>
+<h3>2 秒かけて線を描く</h3>
+<p>タイムラインに浮動小数点トラックを追加し、0 秒に 0、2 秒に 1 を設定します。<strong>Update</strong> をラインの <strong>Set Draw Progress</strong> に、値を <strong>Fraction</strong> に接続します。<strong>Play from Start</strong> で再生すると終端が先端に追従します。</p>
+<img src="images/reveal.png" alt="2 秒かけて線を描く" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
+<dl><div class="spawn"><dt>Spawn Line</dt><dd>ワールド座標の配列を渡し、戻り値のアクターを保持します。</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>同じアクターの経路や描画方法を変更します。</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>線を 1 本、または現在のワールド内の全ラインを削除します。</dd></div></dl>
+</section>
+<section id="packaging"><h2><small>06</small>パッケージ化</h2>
+<p>すべての線を実行時に生成する場合、パッケージ化の前に次のリストに <strong>/PixelQuill</strong> を追加し、マテリアルとアイコンを含めます。</p>
+<div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
+<p class="note">画像は設定例です。デモシーンは付属しません。</p>
+</section>
+</article></div>
+</main>
+<footer><div class="wrap bar"><a href="#top">PixelQuill ↑</a><a href="https://github.com/KyuuKyuuStone/PixelQuill-Docs">GitHub ↗</a></div></footer>
+</body></html>

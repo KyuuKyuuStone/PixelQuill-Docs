@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelQuill 1.1 · Líneas animadas con splines en Unreal Engine 5 | Documentación</title>
+<meta name="description" content="Usa Blueprints para guiar al jugador en las curvas, trazar vuelos o enviar pulsos entre nodos.">
+<link rel="canonical" href="https://kyuukyuustone.github.io/PixelQuill-Docs/es.html">
+<link rel="alternate" hreflang="en" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kyuukyuustone.github.io/PixelQuill-Docs/zh.html">
+<link rel="alternate" hreflang="ja" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ja.html">
+<link rel="alternate" hreflang="ko" href="https://kyuukyuustone.github.io/PixelQuill-Docs/ko.html">
+<link rel="alternate" hreflang="es" href="https://kyuukyuustone.github.io/PixelQuill-Docs/es.html">
+<link rel="alternate" hreflang="fr" href="https://kyuukyuustone.github.io/PixelQuill-Docs/fr.html">
+<link rel="alternate" hreflang="de" href="https://kyuukyuustone.github.io/PixelQuill-Docs/de.html">
+<link rel="alternate" hreflang="pt-BR" href="https://kyuukyuustone.github.io/PixelQuill-Docs/pt-br.html">
+<link rel="alternate" hreflang="x-default" href="https://kyuukyuustone.github.io/PixelQuill-Docs/">
+<meta property="og:image" content="https://kyuukyuustone.github.io/PixelQuill-Docs/images/early.png">
+<meta property="og:title" content="PixelQuill 1.1 · Líneas animadas con splines en Unreal Engine 5 | Documentación">
+<meta property="og:description" content="Usa Blueprints para guiar al jugador en las curvas, trazar vuelos o enviar pulsos entre nodos.">
+<meta property="og:url" content="https://kyuukyuustone.github.io/PixelQuill-Docs/es.html">
+<meta name="theme-color" content="#0a101c">
+<link rel="icon" href="images/feather.png">
+<link rel="stylesheet" href="site.css">
+<script src="links.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img width="36" height="36" src="images/feather.png" alt="">PixelQuill</a><span class="subtitle">Documentación</span>
+<details class="language"><summary>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+Español</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a><a href="zh.html" lang="zh-Hans" hreflang="zh-Hans" >简体中文</a><a href="ja.html" lang="ja" hreflang="ja" >日本語</a><a href="ko.html" lang="ko" hreflang="ko" >한국어</a><a href="es.html" lang="es" hreflang="es" aria-current="page">Español</a><a href="fr.html" lang="fr" hreflang="fr" >Français</a><a href="de.html" lang="de" hreflang="de" >Deutsch</a><a href="pt-br.html" lang="pt-BR" hreflang="pt-BR" >Português do Brasil</a></nav></details></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><div class="eyebrow">PixelQuill 1.1 <b>·</b> UE 5.4–5.9 <b>·</b> Win64</div>
+<h1>Líneas animadas con splines en Unreal Engine 5</h1><p>Usa Blueprints para guiar al jugador en las curvas, trazar vuelos o enviar pulsos entre nodos.</p>
+<div class="buttons"><a class="primary" href="#start">Primeros pasos ↓</a><a href="#presets">Ejemplos de estilos ↘</a>
+<a data-service="youtube" hidden>YouTube ↗</a><a data-service="fab" hidden>Fab ↗</a></div></div>
+<img class="cover" src="images/early.png" alt="Líneas animadas con splines en Unreal Engine 5" width="1280" height="720" fetchpriority="high">
+</div></div>
+<div class="wrap layout"><aside><nav><a href="#start"><small>01</small>Primeros pasos</a>
+<a href="#examples"><small>02</small>Progreso de ruta</a>
+<a href="#modes"><small>03</small>Modos de renderizado</a>
+<a href="#presets"><small>04</small>Ejemplos de estilos</a>
+<a href="#blueprints"><small>05</small>Control con Blueprints</a>
+<a href="#packaging"><small>06</small>Empaquetado</a></nav></aside>
+<article>
+<section id="start"><h2><small>01</small>Primeros pasos</h2>
+<p>PixelQuill es un complemento de pago. La compra y la descarga se realizan exclusivamente en Fab.</p>
+<ol>
+<li>Tras la instalación, activa ambos complementos en <strong>Edit → Plugins</strong> y reinicia el editor.<div class="settings"><span>PixelQuill</span><span>ProceduralMeshComponent</span></div></li>
+<li>Activa <strong>Show Plugin Content</strong> en los ajustes del explorador de contenido. Arrastra el actor al nivel y mueve los puntos de la spline.<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
+<li>Ajusta estos valores, pulsa <strong>Apply Selected Style</strong> y activa <strong>Realtime</strong> en el visor.<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
+<li>Ajusta la velocidad con <strong>Flow Speed</strong> y la separación con <strong>Tiling Period</strong>.</li></ol>
+</section>
+<section id="examples"><h2><small>02</small>Progreso de ruta</h2>
+<p>Elige una captura para ver cómo se atenúa el tramo recorrido. El juego calcula la ruta y el progreso y PixelQuill los dibuja.</p>
+<figure>
+<img id="route-frame" data-title="Progreso de ruta" src="images/mid.png" alt="Progreso de ruta · 30%" width="1280" height="720" loading="lazy">
+<figcaption><span aria-live="polite">Set Traveled Fraction → <b id="readout">0.30</b></span><div class="stages">
+<button data-frame="early" data-value="0.03" aria-pressed="false">3%</button>
+<button data-frame="mid" data-value="0.30" aria-pressed="true">30%</button>
+<button data-frame="late" data-value="0.58" aria-pressed="false">58%</button></div></figcaption>
+</figure>
+<div class="settings"><span>Screen · Navigation</span><span>Width Pixels 31</span><span>Flow Speed 3.5</span><span>Corner Radius 2.25</span></div>
+<p>Mantén <strong>Draw Progress</strong> en 1. Con <strong>Set Traveled Fraction</strong> en 0.30, el primer 30% usa <strong>Traveled Opacity</strong> (0.25 por defecto). Screen mide la longitud proyectada, que depende de la cámara.</p>
+</section>
+<section id="modes"><h2><small>03</small>Modos de renderizado</h2>
+<img src="images/modes.png" alt="Screen / World / Decal" width="1280" height="720" loading="lazy">
+<dl class="modes"><div class="screen"><dt>Screen</dt><dd>Ancho fijo en píxeles. Las flechas rígidas y las ondas finales son exclusivas de Screen.</dd></div><div class="world"><dt>World</dt><dd>Malla en forma de cinta con ancho en cm. Los objetos pueden ocultarla.</dd></div><div class="decal"><dt>Decal</dt><dd>Se proyecta sobre superficies visibles usando la profundidad de la escena. Ancho en cm.</dd></div></dl>
+</section>
+<section id="presets"><h2><small>04</small>Ejemplos de estilos</h2>
+<p>Aplica primero el preajuste y luego modifica los valores. Abre cada ejemplo para ver los ajustes.</p>
+<h3>Conexiones urbanas</h3>
+<img src="images/network.png" alt="Conexiones urbanas" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Comet · Screen</span><span>Spawn Line × 8</span><span>Width Pixels 17</span><span>Sweep Length 17</span><span>Sweep Period 2.00–3.26</span></div>
+<details class="example"><summary>Flechas en curvas cerradas <small>Navigation</small></summary><img src="images/arrows.png" alt="Flechas en curvas cerradas" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 63</span><span>Flow Speed 3.2</span><span>Tiling Period 1.32</span><span>Corner Radius 2.3</span></div></details>
+<details class="example"><summary>Pulso en movimiento <small>Comet</small></summary><img src="images/comet.png" alt="Pulso en movimiento" width="1280" height="720" loading="lazy"><div class="settings"><span>Screen</span><span>Width Pixels 36</span><span>Sweep Period 2.1</span><span>Sweep Length 23</span><span>Glow Width 1.45</span></div></details>
+<details class="example"><summary>Centro estrecho <small>Prism</small></summary><img src="images/profiles.png" alt="Centro estrecho" width="1280" height="720" loading="lazy"><div class="settings"><span>Width Pixels 45</span><span>Width Profile (1, 0.12, 1)</span><span>Middle Position 0.5</span></div></details>
+<details class="example"><summary>Atenuación tras objetos <small>Screen</small></summary><img src="images/depth.png" alt="Atenuación tras objetos" width="1280" height="720" loading="lazy"><div class="settings"><span>Occluded Opacity 0.07</span><span>Occlusion Fade Cm 18</span></div></details>
+<img src="images/cover.png" alt="Ejemplos de estilos" width="1280" height="720" loading="lazy">
+<details class="example"><summary>Los 10 preajustes <small>Style Preset</small></summary><img src="images/styles.png" alt="Los 10 preajustes" width="1280" height="720" loading="lazy"><div class="settings"><span>Solid</span><span>Marching Ants</span><span>Arrow Flow</span><span>Energy</span><span>Neon</span><span>Radar</span><span>Hologram</span><span>Comet</span><span>Navigation</span><span>Prism</span></div></details>
+</section>
+<section id="blueprints"><h2><small>05</small>Control con Blueprints</h2>
+<h3>Dibuja una línea en dos segundos</h3>
+<p>Añade una pista de tipo float al Timeline con claves en 0 s (0) y 2 s (1). Conecta <strong>Update</strong> a <strong>Set Draw Progress</strong> de la línea y el valor a <strong>Fraction</strong>. Ejecuta <strong>Play from Start</strong>. El remate sigue a la punta.</p>
+<img src="images/reveal.png" alt="Dibuja una línea en dos segundos" width="1280" height="720" loading="lazy">
+<div class="settings"><span>Prism</span><span>Width Pixels 29</span><span>Width Profile (0.2, 0.72, 1)</span><span>Glow Width 0.8</span></div>
+<dl><div class="spawn"><dt>Spawn Line</dt><dd>Pasa un arreglo de puntos en coordenadas del mundo y guarda el actor devuelto.</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>Actualiza el recorrido o el modo de renderizado del mismo actor.</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>Elimina una línea o todas las del mundo actual.</dd></div></dl>
+</section>
+<section id="packaging"><h2><small>06</small>Empaquetado</h2>
+<p>Si todas las líneas se generan en tiempo de ejecución, añade <strong>/PixelQuill</strong> a la lista siguiente antes de empaquetar para incluir materiales e iconos.</p>
+<div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
+<p class="note">Las capturas ilustran los ajustes. Las escenas de demostración no se incluyen.</p>
+</section>
+</article></div>
+</main>
+<footer><div class="wrap bar"><a href="#top">PixelQuill ↑</a><a href="https://github.com/KyuuKyuuStone/PixelQuill-Docs">GitHub ↗</a></div></footer>
+</body></html>

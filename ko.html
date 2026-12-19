@@ -53,6 +53,10 @@
 <li>콘텐츠 브라우저 설정에서 <strong>Show Plugin Content</strong>를 켜세요. 아래 액터를 레벨에 끌어 놓고 스플라인 포인트를 옮기세요.<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
 <li>아래 값을 설정하고 <strong>Apply Selected Style</strong>을 누른 후 뷰포트에서 <strong>Realtime</strong>을 켜세요.<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
 <li><strong>Flow Speed</strong>로 화살표 속도를, <strong>Tiling Period</strong>로 간격을 조절하세요.</li></ol>
+<h3 id="levels">편집 가능한 예제 레벨 11개</h3>
+<p>유료 플러그인에는 영상의 도시와 효과가 포함됩니다. 아래 첫 맵을 열고 <strong>Play</strong>를 누르세요. 재생을 멈춘 뒤 <strong>01 Lines</strong>의 액터를 내 레벨로 복사하세요. 각 맵의 레벨 시퀀스는 <strong>Examples → Sequences</strong>에 있습니다.</p>
+<div class="settings"><span>/PixelQuill/Examples/Maps</span><span>L_PQ_01_CityNavigation</span><span>L_PQ_02_City256</span><span>L_PQ_03_Network</span></div>
+<p class="note">도시 배경에는 충돌 및 내비게이션 데이터가 없습니다. 선만 복사하면 프로젝트의 카메라와 노출을 유지할 수 있습니다.</p>
 </section>
 <section id="examples"><h2><small>02</small>경로 진행률</h2>
 <p>진행률을 선택해 지나온 구간이 흐려지는 모습을 확인하세요. 게임에서 경로와 진행률을 계산하면 PixelQuill이 그립니다.</p>
@@ -95,9 +99,9 @@
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>월드 좌표 배열을 전달하고 반환된 액터를 저장하세요.</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>같은 액터의 경로나 렌더링 방식을 변경합니다.</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>선 하나 또는 현재 월드의 모든 선을 제거합니다.</dd></div></dl>
 </section>
 <section id="packaging"><h2><small>06</small>패키징</h2>
-<p>모든 선을 런타임에 생성한다면 패키징 전에 다음 목록에 <strong>/PixelQuill</strong>을 추가해 머티리얼과 아이콘을 포함하세요.</p>
+<p>모든 선을 런타임에 생성한다면 패키징 전에 다음 목록에 <strong>/PixelQuill/Materials</strong>, <strong>/PixelQuill/Textures</strong>, <strong>/PixelQuill/Blueprints</strong>을 추가해 머티리얼과 아이콘을 포함하세요.</p>
 <div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
-<p class="note">스크린샷은 설정 예시입니다. 데모 장면은 포함되지 않습니다.</p>
+
 </section>
 </article></div>
 </main>

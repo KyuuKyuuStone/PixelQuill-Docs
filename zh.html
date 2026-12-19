@@ -53,6 +53,10 @@
 <li>在内容浏览器设置中勾选 <strong>Show Plugin Content</strong>。将下方蓝图拖入关卡，移动样条控制点。<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
 <li>按下方设置参数，点击 <strong>Apply Selected Style</strong>，再开启视口的 <strong>Realtime</strong>。<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
 <li>用 <strong>Flow Speed</strong> 调整箭头速度，用 <strong>Tiling Period</strong> 调整间距。</li></ol>
+<h3 id="levels">11 个可编辑示例关卡</h3>
+<p>付费插件包含宣传片里的城市与特效。打开下方第一张地图并点击 <strong>Play</strong>。停止播放后，从大纲的 <strong>01 Lines</strong> 复制一条线到自己的关卡。每张地图的同名关卡序列都在 <strong>Examples → Sequences</strong>。</p>
+<div class="settings"><span>/PixelQuill/Examples/Maps</span><span>L_PQ_01_CityNavigation</span><span>L_PQ_02_City256</span><span>L_PQ_03_Network</span></div>
+<p class="note">城市是展示布景，不带碰撞和寻路数据。只复制线条即可保留自己项目的镜头和曝光。</p>
 </section>
 <section id="examples"><h2><small>02</small>路线进度</h2>
 <p>切换进度，观察已走过的路段变暗。游戏负责寻路和计算进度，PixelQuill 负责绘制。</p>
@@ -95,9 +99,9 @@
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>传入世界坐标点数组，保存返回的线条对象。</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>在同一个对象上更新路线或切换渲染方式。</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>移除单条线，或清除当前世界中的全部线条。</dd></div></dl>
 </section>
 <section id="packaging"><h2><small>06</small>打包</h2>
-<p>若所有线条都在运行时生成，请在打包前将 <strong>/PixelQuill</strong> 加入以下列表，确保材质和图标被打包。</p>
+<p>若所有线条都在运行时生成，请在打包前将 <strong>/PixelQuill/Materials</strong>, <strong>/PixelQuill/Textures</strong>, <strong>/PixelQuill/Blueprints</strong> 加入以下列表，确保材质和图标被打包。</p>
 <div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
-<p class="note">截图仅演示设置效果，演示场景不随插件提供。</p>
+
 </section>
 </article></div>
 </main>

@@ -53,6 +53,10 @@ Español</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a>
 <li>Activa <strong>Show Plugin Content</strong> en los ajustes del explorador de contenido. Arrastra el actor al nivel y mueve los puntos de la spline.<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
 <li>Ajusta estos valores, pulsa <strong>Apply Selected Style</strong> y activa <strong>Realtime</strong> en el visor.<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
 <li>Ajusta la velocidad con <strong>Flow Speed</strong> y la separación con <strong>Tiling Period</strong>.</li></ol>
+<h3 id="levels">11 niveles de ejemplo editables</h3>
+<p>El plugin de pago incluye la ciudad y los efectos del tráiler. Abre el primer mapa y pulsa <strong>Play</strong>. Detén la reproducción y copia un actor de <strong>01 Lines</strong> a tu nivel. Las secuencias están en <strong>Examples → Sequences</strong>.</p>
+<div class="settings"><span>/PixelQuill/Examples/Maps</span><span>L_PQ_01_CityNavigation</span><span>L_PQ_02_City256</span><span>L_PQ_03_Network</span></div>
+<p class="note">La ciudad es un fondo sin colisiones ni datos de navegación. Copia solo las líneas para conservar tu cámara y exposición.</p>
 </section>
 <section id="examples"><h2><small>02</small>Progreso de ruta</h2>
 <p>Elige una captura para ver cómo se atenúa el tramo recorrido. El juego calcula la ruta y el progreso y PixelQuill los dibuja.</p>
@@ -95,9 +99,9 @@ Español</summary><nav><a href="index.html" lang="en" hreflang="en" >English</a>
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>Pasa un arreglo de puntos en coordenadas del mundo y guarda el actor devuelto.</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>Actualiza el recorrido o el modo de renderizado del mismo actor.</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>Elimina una línea o todas las del mundo actual.</dd></div></dl>
 </section>
 <section id="packaging"><h2><small>06</small>Empaquetado</h2>
-<p>Si todas las líneas se generan en tiempo de ejecución, añade <strong>/PixelQuill</strong> a la lista siguiente antes de empaquetar para incluir materiales e iconos.</p>
+<p>Si todas las líneas se generan en tiempo de ejecución, añade <strong>/PixelQuill/Materials</strong>, <strong>/PixelQuill/Textures</strong>, <strong>/PixelQuill/Blueprints</strong> a la lista siguiente antes de empaquetar para incluir materiales e iconos.</p>
 <div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
-<p class="note">Las capturas ilustran los ajustes. Las escenas de demostración no se incluyen.</p>
+
 </section>
 </article></div>
 </main>

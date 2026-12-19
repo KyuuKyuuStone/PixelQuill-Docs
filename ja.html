@@ -53,6 +53,10 @@
 <li>コンテンツブラウザの設定で <strong>Show Plugin Content</strong> を有効にします。下のアクターをレベルにドラッグしてスプラインの点を移動します。<div class="settings"><span>/PixelQuill/Blueprints/BP_PixelQuillLine</span></div></li>
 <li>次の値を設定して <strong>Apply Selected Style</strong> を押し、ビューポートの <strong>Realtime</strong> を有効にします。<div class="settings"><span>Render Mode → Screen</span><span>Width Pixels → 24</span><span>Style Preset → Navigation</span></div></li>
 <li><strong>Flow Speed</strong> で矢印の速度を、<strong>Tiling Period</strong> で間隔を調整します。</li></ol>
+<h3 id="levels">編集可能な 11 のサンプルレベル</h3>
+<p>有料プラグインには動画の街とエフェクトが付属します。最初のマップを開き <strong>Play</strong> を押します。停止後、<strong>01 Lines</strong> のアクターを自分のレベルにコピーできます。対応するレベルシーケンスは <strong>Examples → Sequences</strong> にあります。</p>
+<div class="settings"><span>/PixelQuill/Examples/Maps</span><span>L_PQ_01_CityNavigation</span><span>L_PQ_02_City256</span><span>L_PQ_03_Network</span></div>
+<p class="note">街は背景用で、コリジョンや経路探索データは含みません。ラインだけをコピーすると元のカメラと露出を維持できます。</p>
 </section>
 <section id="examples"><h2><small>02</small>ルートの進捗</h2>
 <p>進捗を選ぶと通過区間が薄くなります。ゲーム側で経路と進捗を計算し、PixelQuill で描画します。</p>
@@ -95,9 +99,9 @@
 <dl><div class="spawn"><dt>Spawn Line</dt><dd>ワールド座標の配列を渡し、戻り値のアクターを保持します。</dd></div><div class="edit"><dt>Set Points / Set Render Mode</dt><dd>同じアクターの経路や描画方法を変更します。</dd></div><div class="remove"><dt>Destroy Line / Clear Lines</dt><dd>線を 1 本、または現在のワールド内の全ラインを削除します。</dd></div></dl>
 </section>
 <section id="packaging"><h2><small>06</small>パッケージ化</h2>
-<p>すべての線を実行時に生成する場合、パッケージ化の前に次のリストに <strong>/PixelQuill</strong> を追加し、マテリアルとアイコンを含めます。</p>
+<p>すべての線を実行時に生成する場合、パッケージ化の前に次のリストに <strong>/PixelQuill/Materials</strong>, <strong>/PixelQuill/Textures</strong>, <strong>/PixelQuill/Blueprints</strong> を追加し、マテリアルとアイコンを含めます。</p>
 <div class="settings"><span>Project Settings → Packaging → Directories to Always Cook</span></div>
-<p class="note">画像は設定例です。デモシーンは付属しません。</p>
+
 </section>
 </article></div>
 </main>

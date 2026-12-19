@@ -14,4 +14,4 @@ Draw animated routes, connections and trails from spline points. Use Screen for 
 
 ## Plugin access
 
-PixelQuill is a paid plugin. Purchases and downloads go through Fab exclusively. This repository contains public documentation and example screenshots only. The paid plugin includes [11 editable levels](https://kyuukyuustone.github.io/PixelQuill-Docs/#levels) with matching sequences. Plugin files and demo assets stay out of this public repository.
+PixelQuill is a paid plugin. Purchases and downloads go through Fab exclusively. This repository contains public documentation and example screenshots only. The paid plugin includes [20 editable examples in one gallery and 11 trailer scenes](https://kyuukyuustone.github.io/PixelQuill-Docs/#levels) with matching sequences. Plugin files and demo assets stay out of this public repository.

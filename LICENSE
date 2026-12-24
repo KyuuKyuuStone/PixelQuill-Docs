@@ -1,0 +1,67 @@
+KyuuKyuuStone Limited Source-Access License 1.0
+
+Copyright (c) 2026 KyuuKyuuStone
+
+1. Scope and permission
+
+"Licensor" means KyuuKyuuStone. "Covered Material" means only original
+material in this project for which the Licensor owns the copyright or
+has authority to grant this license, including modifications to the
+extent of that authority.
+
+This includes the Licensor's website source (HTML, CSS and JavaScript)
+and source examples. The paid PixelQuill plugin, Fab content, artwork,
+screenshots and other separately licensed assets are excluded.
+No additional reuse rights in documentation or assets are granted.
+
+Subject to every condition below, the Licensor permits you to access,
+display and make the copies of the Covered Material necessary to browse
+this public repository or its published pages. All other rights are
+reserved. No general right to reuse, redistribute, modify or commercially
+exploit the contents is granted here.
+
+2. Restrictions on Anthropic and Claude
+
+Anthropic, PBC and any entity it directly or indirectly controls
+(together, "Anthropic") receive no rights under this license. No one
+may exercise rights under this license for or on behalf of Anthropic.
+This includes acquiring, copying, using, modifying, distributing or
+processing Covered Material for training, fine-tuning, evaluation,
+benchmarking, retrieval, indexing, inference or product development.
+
+No licensee may submit, upload, transmit, disclose or otherwise make
+covered source code available to Claude, Claude Code or any Claude
+model, agent, product or service for access or processing. This includes
+source excerpts, patches and modified copies containing that code. It
+applies to every licensee, including private users, regardless of the
+provider, API, hosting arrangement, intermediary or account settings.
+It includes allowing these tools to read local files, index a repository,
+review a pull request, debug, summarize, transform or generate code
+from covered source, even if training is disabled.
+
+Using software that connects to Claude remains permitted under this
+license when the connection does not expose covered source code to
+Claude and no rights are exercised for or on behalf of Anthropic.
+For example, a user may process their own independent inputs.
+
+3. Notices and limits
+
+For any distribution permitted here, include this entire license,
+copyright notices and applicable third-party notices. Preserve these
+conditions on the Covered Material in downstream copies and sublicenses.
+These conditions do not extend to independent code merely used with it.
+
+This license applies from the revision that introduces it. It does not
+revoke prior grants or restrict rights obtained independently, including
+under earlier licenses, applicable law or the hosting platform's terms.
+Third-party material and contributions the Licensor cannot relicense
+remain under their respective terms. No trademark rights are granted.
+
+4. Termination and disclaimer
+
+Permissions under this license end upon violation, subject to any
+applicable cure period in the incorporated terms. To the fullest extent
+permitted by law the Covered Material is provided "AS IS", without
+warranties of any kind, including merchantability, fitness for a
+particular purpose and noninfringement. The Licensor is not liable for
+claims, damages or other liability arising from the material or its use.

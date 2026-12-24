@@ -3,6 +3,7 @@
 !.gitignore
 !.nojekyll
 !README.md
+!LICENSE
 !index.html
 !zh.html
 !ja.html
